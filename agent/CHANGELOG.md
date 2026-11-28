@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.24.13
+
+- Slots that are loaded but whose material the printer does not report (e.g. Snapmaker U1 heads without an RFID tag, AFC and Happy Hare) now show “Filament not reported” with an assign button instead of “empty”.
+- Phone and tablet: the × of the spool page was hidden behind the header – you can close it again.
+- Slots: the “+” on an empty slot did nothing – it now opens the dialog to assign a spool.
+
 ## 0.24.12
 
 - “Support ☕” in the More menu when you use AllMyPrinters in the browser (agent on PC, Docker or Home Assistant, allmyprinters.com/web): it opens allmyprinters.com/donate, where you can buy me a coffee if you like the app. Completely voluntary – the Android and iPhone apps don’t show it.
