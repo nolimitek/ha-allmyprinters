@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.12
+
+- “Support ☕” in the More menu when you use AllMyPrinters in the browser (agent on PC, Docker or Home Assistant, allmyprinters.com/web): it opens allmyprinters.com/donate, where you can buy me a coffee if you like the app. Completely voluntary – the Android and iPhone apps don’t show it.
+
 ## 0.24.11
 
 - Plate editor with several plates: when the parts don’t fit on one plate, they are spread over new plates automatically – when opening the editor and with “Arrange all”. Tabs above the bed switch between the plates (on the phone a drop-down list).
