@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.16
+
+- Klipper (e.g. Snapmaker U1): the remaining time follows the real speed. If you change the print speed during a print, the display no longer shows hours left at 99 %.
+
 ## 0.24.15
 
 - Klipper: run your own macros from the printer card. Choose under ⋯ → “Macros and switches” which ones appear as tiles under Controls – macros ask before they run and never run during a print.
