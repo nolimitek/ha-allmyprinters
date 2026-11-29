@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.18
+
+- Klipper printers with several cameras (e.g. Snapmaker U1 with paxx12 and a USB camera): choose the camera below the live view. The choice is remembered per printer on this device.
+- Settings → About links to the open-source licenses. The Docker image now includes THIRD-PARTY-NOTICES.txt.
+
 ## 0.24.17
 
 - iPhone/iPad: “Add files” in the library greyed out STL, 3MF and G-code files and only offered ZIP. You can now pick all of them.
