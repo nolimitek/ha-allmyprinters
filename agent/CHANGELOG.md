@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.24.14
+
+- Ready-made G-code: choose the slot before printing – Snapmaker U1 (from the library and from “Files on the printer”) as well as Bambu Lab, Anycubic, Creality and Elegoo printers with several slots.
+- Library: printing something again preselects the slot used last time (same printer, same material loaded).
+- Bambu Lab: the print view tells you beforehand if the printer reports no USB stick or SD card; for ready-made G-code it now also shows if Developer mode is off.
+- Bambu Lab: clearer messages if the printer does not respond to the start (Developer mode) or if the storage is missing, full or not formatted as FAT32/exFAT.
+- Snapmaker U1: ready-made G-code from the library always started with slot 1.
+
 ## 0.24.13
 
 - Slots that are loaded but whose material the printer does not report (e.g. Snapmaker U1 heads without an RFID tag, AFC and Happy Hare) now show “Filament not reported” with an assign button instead of “empty”.
