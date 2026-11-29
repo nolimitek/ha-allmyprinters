@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.15
+
+- Klipper: run your own macros from the printer card. Choose under ⋯ → “Macros and switches” which ones appear as tiles under Controls – macros ask before they run and never run during a print.
+- Klipper: switch output pins (e.g. a relay) that are not lights. Choose them per printer, give them a name, and allow switching during a print per pin.
+
 ## 0.24.14
 
 - Ready-made G-code: choose the slot before printing – Snapmaker U1 (from the library and from “Files on the printer”) as well as Bambu Lab, Anycubic, Creality and Elegoo printers with several slots.
