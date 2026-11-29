@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.17
+
+- iPhone/iPad: “Add files” in the library greyed out STL, 3MF and G-code files and only offered ZIP. You can now pick all of them.
+- Phone: with two or more printers, the ⋯ menu of a printer opened outside the screen. It is now at the top right of the card and always stays on screen.
+
 ## 0.24.16
 
 - Klipper (e.g. Snapmaker U1): the remaining time follows the real speed. If you change the print speed during a print, the display no longer shows hours left at 99 %.
