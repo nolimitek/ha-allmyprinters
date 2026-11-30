@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.24.19
+
+- Spool history: entries you made yourself (logged by hand, weighed) can be deleted. The remaining amount is recalculated; if the spool was weighed or set later, that value stays.
+- The “Weigh” button and weighed entries now show a scale. The old icon looked like a trash can.
+- Flashforge: the check code can contain letters. On phones the field only offered the number keypad.
+
 ## 0.24.18
 
 - Klipper printers with several cameras (e.g. Snapmaker U1 with paxx12 and a USB camera): choose the camera below the live view. The choice is remembered per printer on this device.
