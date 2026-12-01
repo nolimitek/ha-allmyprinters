@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.24.20
+
+- Snapmaker U1 with original firmware: if the printer stops sending new camera images, the live view says so instead of showing “LIVE”.
+- Flashforge: if the printer refuses a print, its exact answer is included when you report a problem.
+- Printing on Elegoo, Bambu Lab, Anycubic (LAN) and Creality printers: if the connection drops after the upload, we reconnect and then start the print. Before, it could fail with “IllegalStateException”.
+- The log sent with “Report a problem” no longer contains an address typed in while adding a printer.
+
 ## 0.24.19
 
 - Spool history: entries you made yourself (logged by hand, weighed) can be deleted. The remaining amount is recalculated; if the spool was weighed or set later, that value stays.
