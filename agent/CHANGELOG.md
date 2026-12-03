@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.21
+
+- iPhone and iPad: tapping a text field no longer zooms the page in. Before, the bottom bar could slide half out of view while scrolling, and the cursor in “Report a problem” sat next to the text.
+
 ## 0.24.20
 
 - Snapmaker U1 with original firmware: if the printer stops sending new camera images, the live view says so instead of showing “LIVE”.
