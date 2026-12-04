@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.24
+
+- QIDI Box: a slot that holds filament the printer doesn't name now shows “not reported” and can get a spool, instead of looking empty.
+- QIDI Q2 without a QIDI Box (or with the box switched off) showed 4 boxes with 16 empty slots, and no spool could be assigned. It now shows one spool, like any single-head printer.
+
 ## 0.24.23
 
 - Camera in full screen: zoom in with two fingers, or with the mouse wheel in the browser, and drag the zoomed picture around. A tap still closes full screen, and leaving full screen resets the zoom.
