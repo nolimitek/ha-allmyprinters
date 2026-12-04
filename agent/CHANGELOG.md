@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.22
+
+- Bambu Lab: if the printer reports no USB stick or SD card, the printer card now shows a note too, not only the print view. Printing from the app needs a storage medium in the printer (FAT32 or exFAT).
+- Anonymous print start report: when a start fails, the technical reason is now also included for errors that come straight from the connection (for example “not connected” or an FTP reply). Still without addresses or names.
+
 ## 0.24.21
 
 - iPhone and iPad: tapping a text field no longer zooms the page in. Before, the bottom bar could slide half out of view while scrolling, and the cursor in “Report a problem” sat next to the text.
