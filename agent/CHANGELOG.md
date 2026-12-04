@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.23
+
+- Camera in full screen: zoom in with two fingers, or with the mouse wheel in the browser, and drag the zoomed picture around. A tap still closes full screen, and leaving full screen resets the zoom.
+
 ## 0.24.22
 
 - Bambu Lab: if the printer reports no USB stick or SD card, the printer card now shows a note too, not only the print view. Printing from the app needs a storage medium in the printer (FAT32 or exFAT).
