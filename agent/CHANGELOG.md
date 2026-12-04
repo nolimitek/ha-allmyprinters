@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.25
+
+- Cameras: a new page shows the live view of every printer at once, with name, status and progress under each picture. Problems such as a print error or an empty spool are marked in red. Tap a picture for full screen and pinch to zoom. Open it from the camera button next to “My printers” or from the menu under the title.
+- Home screen: in Settings → General you can now choose what “My printers” shows. Spools on the printer cards can be folded into one line with the colors, per printer or for all, and printing printers can show as a slim line with progress and time left. Paused prints stay open.
+
 ## 0.24.24
 
 - QIDI Box: a slot that holds filament the printer doesn't name now shows “not reported” and can get a spool, instead of looking empty.
