@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.24.26
+
+- Adding a printer by hand: if what you typed is not an address (for example plain text or a broken IP), a remote-access address such as OctoEverywhere or Obico, or a name that reaches no printer, the app now says so and what it needs instead: the printer's IP address on your home network.
+- Sending a print: after a short connection hiccup the app now tries once more by itself, but only if the printer is reachable and not printing, so a print never starts twice.
+- Camera: if the picture is already open in another app (for example the manufacturer's app or a slicer) and the printer allows no more viewers, you now see “The camera is busy” instead of “No camera”. Close it there and the next try finds the picture right away.
+- Bambu Lab: if the printer does not answer the start or developer mode is off, the message now says where to find LAN Only and developer mode on your model (Settings › WLAN on P1/A1, Settings › Network on X1/H2/P2S) and links to the guide.
+- Snapmaker U1: with flow calibration on, only one head was calibrated when a print used several heads (for example two objects in two colors). The app now tells the printer which heads the print uses, so every one of them is calibrated.
+
 ## 0.24.25
 
 - Cameras: a new page shows the live view of every printer at once, with name, status and progress under each picture. Problems such as a print error or an empty spool are marked in red. Tap a picture for full screen and pinch to zoom. Open it from the camera button next to “My printers” or from the menu under the title.
