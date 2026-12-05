@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.27
+
+- Klipper printers (for example Snapmaker U1): when a file with the same name was sent again, for example another plate of the same 3MF, the printer card kept showing the picture and remaining time of the earlier file. The app now reads them fresh for every new print and after every upload. The same goes for the list of files on the printer and the grams used for the “Enough filament?” check.
+
 ## 0.24.26
 
 - Adding a printer by hand: if what you typed is not an address (for example plain text or a broken IP), a remote-access address such as OctoEverywhere or Obico, or a name that reaches no printer, the app now says so and what it needs instead: the printer's IP address on your home network.
