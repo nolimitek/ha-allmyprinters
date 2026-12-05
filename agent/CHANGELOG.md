@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.24.28
+
+- Adding a printer by its address: if no printer answers, the app now says whether nothing answers at that address at all (wrong IP address, or the device is on another network such as guest Wi-Fi, a VPN or mobile data) or whether a device answers that is not a printer the app knows (on Anycubic and Bambu Lab printers, turn on LAN mode). Before, the message only mentioned Klipper.
+- Report a problem: if you haven't added your printer yet, you can now enter its brand and model.
+- Report a problem: the log now also shows what the camera did (sources found, first picture, picture stalled, closed without a picture), without any addresses. This helps us find camera problems.
+
 ## 0.24.27
 
 - Klipper printers (for example Snapmaker U1): when a file with the same name was sent again, for example another plate of the same 3MF, the printer card kept showing the picture and remaining time of the earlier file. The app now reads them fresh for every new print and after every upload. The same goes for the list of files on the printer and the grams used for the “Enough filament?” check.
