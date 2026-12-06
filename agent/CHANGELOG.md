@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.29
+
+- Internal preparations for later features. Nothing changes in use.
+
 ## 0.24.28
 
 - Adding a printer by its address: if no printer answers, the app now says whether nothing answers at that address at all (wrong IP address, or the device is on another network such as guest Wi-Fi, a VPN or mobile data) or whether a device answers that is not a printer the app knows (on Anycubic and Bambu Lab printers, turn on LAN mode). Before, the message only mentioned Klipper.
