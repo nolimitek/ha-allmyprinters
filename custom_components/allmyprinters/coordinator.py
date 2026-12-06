@@ -11,6 +11,7 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import CONF_HOST, CONF_PORT
 from homeassistant.core import CALLBACK_TYPE, HassJob, HomeAssistant, callback
 from homeassistant.exceptions import ConfigEntryAuthFailed, HomeAssistantError
+from homeassistant.helpers import issue_registry as ir
 from homeassistant.helpers.event import async_call_later
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 
@@ -18,6 +19,7 @@ from .api import AllMyPrintersApi, AllMyPrintersAuthError, AllMyPrintersError, a
 from .const import COMMAND_REFRESH_DELAY, CONF_SCAN_INTERVAL, CONF_SLUG, DEFAULT_PORT, DEFAULT_SCAN_INTERVAL, DOMAIN
 
 _LOGGER = logging.getLogger(__name__)
+PRO_URL = "https://allmyprinters.com/en/pro/"
 
 type AllMyPrintersConfigEntry = ConfigEntry[AllMyPrintersCoordinator]
 
@@ -36,6 +38,7 @@ class AllMyPrintersCoordinator(DataUpdateCoordinator[dict[str, Any]]):
             update_interval=timedelta(seconds=entry.options.get(CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL)),
         )
         self.api = api
+        api.on_plan = self._pro_issue
         self.agent_device_id: str | None = None
         self._unsub_command_refresh: CALLBACK_TYPE | None = None
         # cancel_on_shutdown: Home Assistant drops a pending refresh when it stops
@@ -48,8 +51,12 @@ class AllMyPrintersCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         except AllMyPrintersAuthError as err:
             raise ConfigEntryAuthFailed(translation_domain=DOMAIN, translation_key="auth_failed") from err
         except AllMyPrintersError as err:
+            if err.code == "plan":   # 402: Home Assistant is part of AllMyPrinters Pro for this agent
+                self._pro_issue("ha", True)
+                raise UpdateFailed(translation_domain=DOMAIN, translation_key="pro_required") from err
             raise UpdateFailed(translation_domain=DOMAIN, translation_key="update_failed",
                                translation_placeholders={"error": err.code}) from err
+        self._pro_issue("ha", False)
         printers = {str(p["id"]): p for p in data.get("printers", []) if isinstance(p, dict) and p.get("id")}
         spools = data.get("spools") or {}
         items = {str(s["id"]): s for s in spools.get("items") or [] if isinstance(s, dict) and s.get("id") is not None}
@@ -63,6 +70,17 @@ class AllMyPrintersCoordinator(DataUpdateCoordinator[dict[str, Any]]):
             "usage": data.get("usage") or {},
             "time": data.get("time"),
         }
+
+    @callback
+    def _pro_issue(self, feature: str, locked: bool) -> None:
+        """Repair issue "… is part of AllMyPrinters Pro" (feature ha or camera), removed again once it works."""
+        issue_id = f"pro_{feature}_{self.config_entry.entry_id}"
+        if locked:
+            ir.async_create_issue(self.hass, DOMAIN, issue_id, is_fixable=False, is_persistent=False,
+                                  severity=ir.IssueSeverity.WARNING, translation_key=f"pro_{feature}",
+                                  learn_more_url=PRO_URL)
+        else:
+            ir.async_delete_issue(self.hass, DOMAIN, issue_id)
 
     @property
     def account_id(self) -> str:

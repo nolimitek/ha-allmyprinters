@@ -436,6 +436,19 @@
     },
     "print_only": {
       "message": "Questa ventola si può regolare solo durante una stampa."
+    },
+    "pro_required": {
+      "message": "Per questo agente, Home Assistant fa parte di AllMyPrinters Pro."
+    }
+  },
+  "issues": {
+    "pro_ha": {
+      "title": "Home Assistant fa parte di AllMyPrinters Pro",
+      "description": "Il tuo agente AllMyPrinters è attivo, ma Home Assistant non è abilitato. Tutto il resto dell’agente continua a funzionare come sempre. Una volta abilitato, l’agente lo applica entro 6 ore, o subito con «Verifica ora» nelle sue impostazioni."
+    },
+    "pro_camera": {
+      "title": "La fotocamera fa parte di AllMyPrinters Pro",
+      "description": "Il tuo agente AllMyPrinters è attivo, ma la fotocamera non è abilitata, quindi le immagini restano vuote. Tutto il resto continua a funzionare come sempre. Una volta abilitata, l’agente la applica entro 6 ore, o subito con «Verifica ora» nelle sue impostazioni."
     }
   }
 }

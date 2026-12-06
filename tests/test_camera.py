@@ -158,3 +158,21 @@ async def test_stream_support_follows_the_agent(hass: HomeAssistant, aioclient_m
     async_fire_time_changed(hass, dt_util.utcnow() + timedelta(seconds=60))
     await hass.async_block_till_done()
     assert hass.states.get(CAM).attributes["supported_features"] & CameraEntityFeature.STREAM
+
+
+async def test_camera_part_of_pro(hass: HomeAssistant, aioclient_mock, cam_payload) -> None:
+    """Agent 0.24.29+: /ha/cam answers 402 → repair issue "The camera is part of AllMyPrinters Pro"; a picture removes it again."""
+    from homeassistant.helpers import issue_registry as ir
+
+    aioclient_mock.get(f"{URL}/cam/p1", status=402, json={"ok": False, "error": "plan", "code": "plan:camera"})
+    entry = await _setup(hass, aioclient_mock, cam_payload)
+    with pytest.raises(HomeAssistantError):
+        await async_get_image(hass, CAM)
+    iid = f"pro_camera_{entry.entry_id}"
+    issue = ir.async_get(hass).async_get_issue(DOMAIN, iid)
+    assert issue is not None and issue.translation_key == "pro_camera"
+    aioclient_mock.clear_requests()
+    aioclient_mock.get(URL, json=cam_payload)
+    aioclient_mock.get(f"{URL}/cam/p1", content=JPEG, headers={"Content-Type": "image/jpeg"})
+    assert (await async_get_image(hass, CAM)).content == JPEG
+    assert ir.async_get(hass).async_get_issue(DOMAIN, iid) is None

@@ -330,3 +330,17 @@ async def test_remove_gone_printer(hass: HomeAssistant, aioclient_mock, payload2
     assert (await remove(_device(hass, entry, f"{AGENT_ID}_p2")))["success"]
     assert _device(hass, entry, f"{AGENT_ID}_p2") is None
     assert _device(hass, entry, f"{AGENT_ID}_p1") is not None
+
+
+async def test_pro_issue(hass: HomeAssistant, aioclient_mock, payload) -> None:
+    """Agent 0.24.29+: 402 {"error": "plan"} → repair issue "Home Assistant is part of AllMyPrinters Pro", gone once it works."""
+    from homeassistant.helpers import issue_registry as ir
+
+    entry = await _setup(hass, aioclient_mock, payload)
+    iid = f"pro_ha_{entry.entry_id}"
+    assert ir.async_get(hass).async_get_issue(DOMAIN, iid) is None
+    await _refresh(hass, entry, aioclient_mock, {"ok": False, "error": "plan", "code": "plan:ha", "feature": "ha"}, status=402)
+    issue = ir.async_get(hass).async_get_issue(DOMAIN, iid)
+    assert issue is not None and issue.translation_key == "pro_ha" and "allmyprinters.com" in (issue.learn_more_url or "")
+    await _refresh(hass, entry, aioclient_mock, payload)
+    assert ir.async_get(hass).async_get_issue(DOMAIN, iid) is None

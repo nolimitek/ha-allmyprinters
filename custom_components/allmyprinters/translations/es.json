@@ -436,6 +436,19 @@
     },
     "print_only": {
       "message": "Este ventilador solo se puede ajustar durante una impresión."
+    },
+    "pro_required": {
+      "message": "Para este agente, Home Assistant forma parte de AllMyPrinters Pro."
+    }
+  },
+  "issues": {
+    "pro_ha": {
+      "title": "Home Assistant forma parte de AllMyPrinters Pro",
+      "description": "Tu agente de AllMyPrinters funciona, pero Home Assistant no está activado para él. Todo lo demás del agente sigue funcionando como siempre. Cuando esté activado, el agente lo aplica en un máximo de 6 horas, o al momento con «Comprobar ahora» en sus ajustes."
+    },
+    "pro_camera": {
+      "title": "La cámara forma parte de AllMyPrinters Pro",
+      "description": "Tu agente de AllMyPrinters funciona, pero la cámara no está activada para él, por eso las imágenes quedan vacías. Todo lo demás sigue funcionando como siempre. Cuando esté activada, el agente la aplica en un máximo de 6 horas, o al momento con «Comprobar ahora» en sus ajustes."
     }
   }
 }

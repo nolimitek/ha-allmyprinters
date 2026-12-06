@@ -436,6 +436,19 @@
     },
     "print_only": {
       "message": "Diesen Lüfter kann man nur während eines Drucks einstellen."
+    },
+    "pro_required": {
+      "message": "Home Assistant gehört für diesen Agenten zu AllMyPrinters Pro."
+    }
+  },
+  "issues": {
+    "pro_ha": {
+      "title": "Home Assistant gehört zu AllMyPrinters Pro",
+      "description": "Dein AllMyPrinters-Agent läuft, aber Home Assistant ist für ihn nicht freigeschaltet. Alles andere im Agenten funktioniert weiter wie gewohnt. Sobald es freigeschaltet ist, übernimmt der Agent das innerhalb von 6 Stunden oder sofort mit „Jetzt prüfen“ in seinen Einstellungen."
+    },
+    "pro_camera": {
+      "title": "Die Kamera gehört zu AllMyPrinters Pro",
+      "description": "Dein AllMyPrinters-Agent läuft, aber die Kamera ist für ihn nicht freigeschaltet, deshalb bleiben die Kamerabilder leer. Alles andere funktioniert weiter wie gewohnt. Sobald sie freigeschaltet ist, übernimmt der Agent das innerhalb von 6 Stunden oder sofort mit „Jetzt prüfen“ in seinen Einstellungen."
     }
   }
 }

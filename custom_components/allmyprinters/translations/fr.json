@@ -436,6 +436,19 @@
     },
     "print_only": {
       "message": "Ce ventilateur ne peut être réglé que pendant une impression."
+    },
+    "pro_required": {
+      "message": "Pour cet agent, Home Assistant fait partie d’AllMyPrinters Pro."
+    }
+  },
+  "issues": {
+    "pro_ha": {
+      "title": "Home Assistant fait partie d’AllMyPrinters Pro",
+      "description": "Ton agent AllMyPrinters fonctionne, mais Home Assistant n’est pas activé pour lui. Tout le reste de l’agent continue de fonctionner comme d’habitude. Une fois activé, l’agent le prend en compte dans les 6 heures, ou tout de suite avec « Vérifier maintenant » dans ses réglages."
+    },
+    "pro_camera": {
+      "title": "La caméra fait partie d’AllMyPrinters Pro",
+      "description": "Ton agent AllMyPrinters fonctionne, mais la caméra n’est pas activée pour lui, les images restent donc vides. Tout le reste continue de fonctionner comme d’habitude. Une fois activée, l’agent la prend en compte dans les 6 heures, ou tout de suite avec « Vérifier maintenant » dans ses réglages."
     }
   }
 }

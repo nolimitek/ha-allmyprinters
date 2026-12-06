@@ -436,6 +436,19 @@
     },
     "print_only": {
       "message": "This fan can only be changed while a print is running."
+    },
+    "pro_required": {
+      "message": "Home Assistant is part of AllMyPrinters Pro for this agent."
+    }
+  },
+  "issues": {
+    "pro_ha": {
+      "title": "Home Assistant is part of AllMyPrinters Pro",
+      "description": "Your AllMyPrinters agent is running, but Home Assistant isn’t unlocked for it. Everything else in the agent keeps working as usual. Once it is unlocked, the agent picks it up within 6 hours, or right away with “Check now” in the agent’s settings."
+    },
+    "pro_camera": {
+      "title": "The camera is part of AllMyPrinters Pro",
+      "description": "Your AllMyPrinters agent is running, but the camera isn’t unlocked for it, so camera pictures stay empty. Everything else keeps working as usual. Once it is unlocked, the agent picks it up within 6 hours, or right away with “Check now” in the agent’s settings."
     }
   }
 }

@@ -436,6 +436,19 @@
     },
     "print_only": {
       "message": "Deze ventilator kan alleen tijdens het printen worden ingesteld."
+    },
+    "pro_required": {
+      "message": "Voor deze agent hoort Home Assistant bij AllMyPrinters Pro."
+    }
+  },
+  "issues": {
+    "pro_ha": {
+      "title": "Home Assistant hoort bij AllMyPrinters Pro",
+      "description": "Je AllMyPrinters-agent draait, maar Home Assistant is er niet voor vrijgegeven. Al het andere in de agent blijft gewoon werken. Zodra het is vrijgegeven, neemt de agent het binnen 6 uur over, of meteen met ‘Nu controleren’ in zijn instellingen."
+    },
+    "pro_camera": {
+      "title": "De camera hoort bij AllMyPrinters Pro",
+      "description": "Je AllMyPrinters-agent draait, maar de camera is er niet voor vrijgegeven, daarom blijven de camerabeelden leeg. Al het andere blijft gewoon werken. Zodra hij is vrijgegeven, neemt de agent het binnen 6 uur over, of meteen met ‘Nu controleren’ in zijn instellingen."
     }
   }
 }
