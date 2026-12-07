@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.31
+
+- Print from your slicer (AllMyPrinters Pro): OrcaSlicer, PrusaSlicer and slicers based on them can send files straight to any printer in AllMyPrinters – also to Bambu Lab, Anycubic, Elegoo and Creality. The agent answers like an OctoPrint server; every printer gets its own API key under Settings → Printing. Files go into the library (folder “Slicer”), and “Upload and print” starts the print right away and books the spool.
+
 ## 0.24.30
 
 - Internal preparations for later features. Nothing changes in use.
