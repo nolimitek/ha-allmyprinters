@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.24.34
+
+- Print queue (AllMyPrinters Pro): a model you slice in AllMyPrinters can now also be queued on printers of a different model. Tick them under “Add to queue” – the agent slices a version for each printer model in the background, with the same settings and the filaments you picked in the slicer, and each printer prints its own version. The queue page shows the state per model: being sliced, ready, or why it doesn’t fit (e.g. too many colours or model too big for the bed).
+- Slicing for the queue runs in the background and never blocks your own slicing.
+- Scheduled start: switching to “Finish at” now keeps the start time and shows the expected finish time, instead of an error for prints longer than about an hour.
+
 ## 0.24.33
 
 - Print queue (AllMyPrinters Pro): add jobs – also several copies – and the agent starts them from top to bottom on the next free printer with matching filament, picking the slots itself. After each print the printer waits until the plate is clear: tap “Plate is clear”, or let the camera detect it with a reference image of the empty plate (Monitoring). New page under Printers → Queue: reorder, hold, print once more, pause a printer.
