@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.24.33
+
+- Print queue (AllMyPrinters Pro): add jobs – also several copies – and the agent starts them from top to bottom on the next free printer with matching filament, picking the slots itself. After each print the printer waits until the plate is clear: tap “Plate is clear”, or let the camera detect it with a reference image of the empty plate (Monitoring). New page under Printers → Queue: reorder, hold, print once more, pause a printer.
+- “Start later” and “Add to queue” are now also available after slicing (STL, 3MF, library models, plates, editor) – in step “Send to printer”, right above the buttons. The slot assignment from the slicer is kept for the scheduled start.
+- A print can now be scheduled or queued while the printer is still printing or switched off – the agent checks at start time.
+- “Finish at” after slicing works back from the correct print time.
+
 ## 0.24.32
 
 - More notification channels (AllMyPrinters Pro): besides your phone, the agent can send print events to Discord, Telegram, ntfy, email (your own SMTP server) or any webhook – with a camera image if the printer has a camera. Each channel has its own language and events. Set up under Settings → Notifications; messages go straight from your agent, not via allmyprinters.com.
