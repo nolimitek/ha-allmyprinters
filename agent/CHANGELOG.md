@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.32
+
+- More notification channels (AllMyPrinters Pro): besides your phone, the agent can send print events to Discord, Telegram, ntfy, email (your own SMTP server) or any webhook – with a camera image if the printer has a camera. Each channel has its own language and events. Set up under Settings → Notifications; messages go straight from your agent, not via allmyprinters.com.
+- Scheduled start (AllMyPrinters Pro): in the print dialog, “Start later” starts a print at a chosen time – or “finish at” works back from the estimated print time. The agent keeps the file and only starts if the printer is free and the plate is clear; otherwise you get a notification. Scheduled prints show on the printers page and can be cancelled there.
+
 ## 0.24.31
 
 - Print from your slicer (AllMyPrinters Pro): OrcaSlicer, PrusaSlicer and slicers based on them can send files straight to any printer in AllMyPrinters – also to Bambu Lab, Anycubic, Elegoo and Creality. The agent answers like an OctoPrint server; every printer gets its own API key under Settings → Printing. Files go into the library (folder “Slicer”), and “Upload and print” starts the print right away and books the spool.
