@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.30
+
+- Internal preparations for later features. Nothing changes in use.
+
 ## 0.24.29
 
 - Internal preparations for later features. Nothing changes in use.
