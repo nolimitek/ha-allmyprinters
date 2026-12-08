@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.36
+
+- Failed-print detection: if the camera gives no picture (for example because it is busy), it now waits longer between attempts – 30 seconds, growing to 5 minutes – instead of asking the camera again every 10 seconds.
+- Anycubic cameras (e.g. Kobra X): the agent no longer restarts the camera while it is already streaming it (live view, Home Assistant, failed-print detection). This could leave the camera “busy” until the printer was restarted.
+
 ## 0.24.35
 
 - Your own cameras (AllMyPrinters Pro): add up to four extra cameras to each printer under ⋯ → Cameras – RTSP (e.g. Tapo), MJPEG or snapshot addresses. Choose one as the default view; it is then also used for monitoring and in Home Assistant. A short guide for Tapo cameras is included.
