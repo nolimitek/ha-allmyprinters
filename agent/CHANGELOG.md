@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.25.0
+
+- AI assistant (AllMyPrinters Pro): Claude, ChatGPT and other AI programs can connect to your agent through MCP (Model Context Protocol). They see your printers, camera pictures, spools, print history and library, and find models on 3DSEARCH. Settings → AI assistant.
+- The AI can design parts for you: it writes OpenSCAD, AllMyPrinters renders it and sends back four views, size, weight and printability checks (floating parts, overhangs, fits on your printers). In Claude and ChatGPT you can turn the part in a 3D preview. Designs can be saved to your library.
+- If you allow it, the AI can also prepare prints (slice and show a preview with time and filament), start them or put them into the print queue, and pause, resume or stop a print – always after asking you first. The empty-plate check stays on.
+- From anywhere: add https://allmyprinters.com/mcp as a custom connector in claude.ai, the Claude app or ChatGPT and sign in with a code from your agent (needs “Access from anywhere”). In your home network, Claude Code, Claude Desktop, LM Studio and others connect directly with a key.
+- Live camera views in the browser on your home network: with more than five live views open at the same time (for example your own RTSP cameras on many printers), the sixth and further stayed empty. The live video now comes over a WebSocket, so all of them play.
+
 ## 0.24.36
 
 - Failed-print detection: if the camera gives no picture (for example because it is busy), it now waits longer between attempts – 30 seconds, growing to 5 minutes – instead of asking the camera again every 10 seconds.
