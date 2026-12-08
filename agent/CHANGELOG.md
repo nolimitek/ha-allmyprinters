@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.24.35
+
+- Your own cameras (AllMyPrinters Pro): add up to four extra cameras to each printer under ⋯ → Cameras – RTSP (e.g. Tapo), MJPEG or snapshot addresses. Choose one as the default view; it is then also used for monitoring and in Home Assistant. A short guide for Tapo cameras is included.
+- Camera on devices that can’t play H.264 video, e.g. the iPhone or the device tab in OrcaSlicer: the agent now turns the video into still frames, so the camera picture shows there as well.
+- Remote access (allmyprinters.com/web): if your agent’s page loads only partly (text without layout), it now reloads once by itself and otherwise shows a hint with a “Reload” button instead of a bare page.
+
 ## 0.24.34
 
 - Print queue (AllMyPrinters Pro): a model you slice in AllMyPrinters can now also be queued on printers of a different model. Tick them under “Add to queue” – the agent slices a version for each printer model in the background, with the same settings and the filaments you picked in the slicer, and each printer prints its own version. The queue page shows the state per model: being sliced, ready, or why it doesn’t fit (e.g. too many colours or model too big for the bed).
