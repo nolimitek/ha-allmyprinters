@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.26.1
+
+- Pushover as a notification channel (AllMyPrinters Pro), next to Discord, Telegram, ntfy, email and webhook – with high priority for errors and an optional camera picture.
+
 ## 0.26.0
 
 - A fresher look: tabs and a queue card on My printers, a tidier library and model page, storage locations with photos and clearer print options.
