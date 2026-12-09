@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.26.3
+
+- Failed print starts: the anonymous print-start report now includes the technical reason (connection state, error code of the printer), still without addresses or file names.
+- Daily slicing limit of our slicer server: the message now says what you can do - upgrade to AllMyPrinters Pro or use your own slicer with Docker.
+
 ## 0.26.2
 
 - Elegoo Centauri Carbon 2: file names are reduced to letters, digits, dot, dash and underscore (at most 60 characters) before uploading, so the printer does not reject the upload.
