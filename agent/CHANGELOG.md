@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.25.2
+
+- Bambu Lab P2S, H2D, H2S, H2C and X2D: printing no longer needs a USB stick. Without a stick, the agent puts the file into the printer’s internal storage over your home network and starts the print from there. With a stick inserted, the file goes to the stick as before.
+- If the printer’s internal storage is full, you now get a clear message: delete old files on the printer or insert a USB stick.
+
 ## 0.25.1
 
 - The Docker image – and with it the Home Assistant app – now runs on Node.js 24 instead of Node.js 20, which no longer gets security updates. The Windows agent already ran on a newer Node.js.
