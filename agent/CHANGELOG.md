@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.26.0
+
+- A fresher look: tabs and a queue card on My printers, a tidier library and model page, storage locations with photos and clearer print options.
+- Filament catalogue that keeps itself up to date (SpoolmanDB, more than 12,000 filaments): it shows its date and updates with “Update now” or automatically once a day.
+- Catalogue list in the same style as your spools, with materials as chips and a switch “Only what I have”.
+
 ## 0.25.3
 
 - Temperatures: in the printer card, open “Temperature, fans & light” and tap Nozzle, Bed or Chamber to set a new target right away – also during a print. The printer’s maximum is respected.
