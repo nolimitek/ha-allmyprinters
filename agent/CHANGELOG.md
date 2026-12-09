@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.26.2
+
+- Elegoo Centauri Carbon 2: file names are reduced to letters, digits, dot, dash and underscore (at most 60 characters) before uploading, so the printer does not reject the upload.
+
 ## 0.26.1
 
 - Pushover as a notification channel (AllMyPrinters Pro), next to Discord, Telegram, ntfy, email and webhook – with high priority for errors and an optional camera picture.
