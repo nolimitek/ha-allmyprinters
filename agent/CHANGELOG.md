@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.25.3
+
+- Temperatures: in the printer card, open “Temperature, fans & light” and tap Nozzle, Bed or Chamber to set a new target right away – also during a print. The printer’s maximum is respected.
+- Skip objects: if one part comes loose, skip just that part and the printer keeps printing the others (Klipper and Creality K1/K2; the file has to be sliced with object labels).
+- Sort and group printers: “Sort” above your printers – change the order and put printers into groups such as “Workshop” or “Basement”.
+- Macros explained: known macros get a short explanation in your language; risky ones are marked and ask again before they run, internal ones are listed separately.
+
 ## 0.25.2
 
 - Bambu Lab P2S, H2D, H2S, H2C and X2D: printing no longer needs a USB stick. Without a stick, the agent puts the file into the printer’s internal storage over your home network and starts the print from there. With a stick inserted, the file goes to the stick as before.
