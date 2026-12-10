@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.26.5
+
+- Bambu Lab: a finished .gcode.3mf that holds a single plate other than plate 1 now starts – AllMyPrinters tells the printer the plate that is in the file (before, it always asked for plate 1).
+
 ## 0.26.4
 
 - Snapmaker U1 with the original firmware 2.1.2: the camera showed a still image. AllMyPrinters now wakes the camera and keeps it awake, so the picture moves again; if the printer stops sending new pictures, you see a note instead of LIVE.
