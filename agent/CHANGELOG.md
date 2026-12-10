@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.26.4
+
+- Snapmaker U1 with the original firmware 2.1.2: the camera showed a still image. AllMyPrinters now wakes the camera and keeps it awake, so the picture moves again; if the printer stops sending new pictures, you see a note instead of LIVE.
+
 ## 0.26.3
 
 - Failed print starts: the anonymous print-start report now includes the technical reason (connection state, error code of the printer), still without addresses or file names.
