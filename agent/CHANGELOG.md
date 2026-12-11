@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.26.6
+
+- Import your 3DSEARCH collections once, from a file: Models, Your library, Import from 3DSEARCH. Download the file on 3DSEARCH, choose it in the agent, and every collection becomes a collection in your library with its models bookmarked. AllMyPrinters does not connect to your 3DSEARCH account.
+
 ## 0.26.5
 
 - Bambu Lab: a finished .gcode.3mf that holds a single plate other than plate 1 now starts – AllMyPrinters tells the printer the plate that is in the file (before, it always asked for plate 1).
