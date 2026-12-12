@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.26.7
+
+- Snapmaker U1 screen: with the paxx12 Extended firmware and Remote Screen turned on (firmware-config, Web, Remote Screen Access), the printer menu shows Screen. It shows the printer screen live, and tapping the image taps the printer. Free, no AllMyPrinters Pro needed.
+
 ## 0.26.6
 
 - Import your 3DSEARCH collections once, from a file: Models, Your library, Import from 3DSEARCH. Download the file on 3DSEARCH, choose it in the agent, and every collection becomes a collection in your library with its models bookmarked. AllMyPrinters does not connect to your 3DSEARCH account.
