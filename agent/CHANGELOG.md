@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.26.8
+
+- Spools from the chip (Snapmaker U1): load a spool with a chip and the agent puts it in that head. If it is not in your stock yet, it is created from the chip (brand, material, colour, weight) as a full spool, with Undo on the slot. Can be turned off in Settings, Spools.
+- Different spool loaded? If the printer reports another material or colour than the spool you assigned, the slot says so and offers Change spool (all brands).
+- Colour dots in the slot list when printing in several colours.
+- Smart plug for each printer (AllMyPrinters Pro): Shelly, Tasmota or Home Assistant. Switch it from the printer card and let it turn off after the print once every nozzle is below 50 °C (never during a print, not after a cancel). In this app the Home Assistant address is filled in for you; you only need a long-lived access token.
+
 ## 0.26.7
 
 - Snapmaker U1 screen: with the paxx12 Extended firmware and Remote Screen turned on (firmware-config, Web, Remote Screen Access), the printer menu shows Screen. It shows the printer screen live, and tapping the image taps the printer. Free, no AllMyPrinters Pro needed.
