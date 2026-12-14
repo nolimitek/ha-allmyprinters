@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.26.9
+
+- Connection doctor: “Why offline?” on the printer card (and “Check connection” in the ⋯ menu) checks network, smart plug, port, a new IP address and access step by step, says in one sentence what to do and fixes a new IP with one tap.
+- Share a print by link (AllMyPrinters Pro): family or customers watch progress, time left and the camera picture at allmyprinters.com/s/ – no sign-in, no control, end-to-end encrypted. Until the print is done, or 1 h / 24 h / 7 days; end it any time.
+
 ## 0.26.8
 
 - Spools from the chip (Snapmaker U1): load a spool with a chip and the agent puts it in that head. If it is not in your stock yet, it is created from the chip (brand, material, colour, weight) as a full spool, with Undo on the slot. Can be turned off in Settings, Spools.
