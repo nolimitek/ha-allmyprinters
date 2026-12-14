@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.27.1
+
+- Print requests: customers can send a link (Printables, MakerWorld, Thingiverse …) instead of a file. You open the link, download the model and add the file to the request – then you get the price suggestion and can print or queue it as usual.
+- Request details show small files in KB instead of „0.0 MB“.
+
 ## 0.27.0
 
 - Add-ons (AllMyPrinters Pro, off by default – Settings → Add-ons):
