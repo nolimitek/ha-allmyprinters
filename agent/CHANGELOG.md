@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.27.0
+
+- Add-ons (AllMyPrinters Pro, off by default – Settings → Add-ons):
+- Take print requests: your own link and QR code (optionally allmyprinters.com/r/your-name), customers upload a file and pick quantity and colour, you send a quote and they follow status and camera – end-to-end encrypted, stored encrypted for up to 7 days while the agent is off.
+- Real cost per print: filament, electricity (measured with a Shelly or Tasmota plug) and wear, per print and per month, CSV or PDF.
+- Timelapse studio: a video after every print (9:16, 16:9, 1:1) with name, time, filament and progress bar.
+
 ## 0.26.9
 
 - Connection doctor: “Why offline?” on the printer card (and “Check connection” in the ⋯ menu) checks network, smart plug, port, a new IP address and access step by step, says in one sentence what to do and fixes a new IP with one tap.
