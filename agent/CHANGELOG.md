@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.31.1
+
+- The AllMyPrinters phone app (Android and iPhone) paired with this agent now also shows the plate editor (text, shapes, measure, cut, per-part settings, best orientation), the quick search, "Offer on my request page" and "Hide slots". The app keeps its familiar layout.
+
 ## 0.31.0
 
 - Plate editor: print settings per part (fine, strong or your own infill/walls/layer height) and bed adhesion per part (brim or mouse ears).
