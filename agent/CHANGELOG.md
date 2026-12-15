@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.28.0
+
+- New navigation when you open the agent in a browser: on wide screens a sidebar shows the sub-pages of the area you are in (printers, spools, library views and folders), tablets get a slim bar, phones keep the bottom bar.
+- Quick search (Ctrl K or /): commands, printers (also light on/off), spools, your library and models on 3DSEARCH in one place.
+- Shared prints: an optional title for viewers instead of the file name, changeable later; all active links in Settings → Agent.
+- Security: without a password, the agent only answers when it is opened by an address from your home network (IP, homeassistant.local, .lan/.home names, Tailscale) and refuses requests from other websites. Opening it from the Home Assistant sidebar is not affected. If you open it through your own domain, set a password.
+- Safer handling of ZIP and 3MF files, storage limits for print requests, Discord notifications no longer trigger @mentions.
+
 ## 0.27.1
 
 - Print requests: customers can send a link (Printables, MakerWorld, Thingiverse …) instead of a file. You open the link, download the model and add the file to the request – then you get the price suggestion and can print or queue it as usual.
