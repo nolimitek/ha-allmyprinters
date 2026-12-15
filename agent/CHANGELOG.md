@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.30.2
+
+- Print requests: give each catalog entry its own title and each plate of a 3MF its own photo, so customers can tell variants apart.
+
 ## 0.30.1
 
 - Hide slots you do not use – one by one or a whole unit (for example the built-in holders of a Kobra X when ACE units are connected). Hidden slots no longer show up in the spool row, the slot list or the color assignment for printing.
