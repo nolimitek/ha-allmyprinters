@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.31.0
+
+- Plate editor: print settings per part (fine, strong or your own infill/walls/layer height) and bed adhesion per part (brim or mouse ears).
+- Plate editor: add shapes – as a part, as a hole cut out of a part (e.g. for a screw) or as "more infill" that makes a spot solid.
+- Plate editor: measure (corners and edges snap), cut a part at any height (optionally with pin holes and pins to print along) and "find best orientation" with the overhangs shown in red.
+
 ## 0.30.3
 
 - Print requests: the catalog on the request page gets folders (from your library, changeable per model) and a search, up to 200 models. Customers can also type their own colour next to the colours in stock.
