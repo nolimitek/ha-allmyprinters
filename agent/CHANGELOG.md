@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.30.1
+
+- Hide slots you do not use – one by one or a whole unit (for example the built-in holders of a Kobra X when ACE units are connected). Hidden slots no longer show up in the spool row, the slot list or the color assignment for printing.
+
 ## 0.30.0
 
 - Print requests: offer models and single plates from your library as a catalog (with the photo of the print first), customers choose a color per filament, and shipping can be offered with its own cost next to the print price.
