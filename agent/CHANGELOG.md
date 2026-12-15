@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.30.3
+
+- Print requests: the catalog on the request page gets folders (from your library, changeable per model) and a search, up to 200 models. Customers can also type their own colour next to the colours in stock.
+- Fix: the web interface could get stuck on “Loading …” after opening it several times in the same browser tab.
+
 ## 0.30.2
 
 - Print requests: give each catalog entry its own title and each plate of a 3MF its own photo, so customers can tell variants apart.
