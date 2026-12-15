@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.30.0
+
+- Print requests: offer models and single plates from your library as a catalog (with the photo of the print first), customers choose a color per filament, and shipping can be offered with its own cost next to the print price.
+
 ## 0.29.0
 
 - Plate editor: add text (four fonts, with a sign, tag or round base), put text on a model in its own color, change the color by height on printers with several heads, fill the plate with copies and split files with several bodies into parts.
