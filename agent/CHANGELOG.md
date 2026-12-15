@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.29.0
+
+- Plate editor: add text (four fonts, with a sign, tag or round base), put text on a model in its own color, change the color by height on printers with several heads, fill the plate with copies and split files with several bodies into parts.
+
 ## 0.28.1
 
 - Find models on a computer: the filter column is gone. Platforms, sorting, price and area are buttons above the results that open a small menu, your library and collections are in the sidebar under Find models, and the results use the full width.
