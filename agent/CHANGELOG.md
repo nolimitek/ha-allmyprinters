@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.28.1
+
+- Find models on a computer: the filter column is gone. Platforms, sorting, price and area are buttons above the results that open a small menu, your library and collections are in the sidebar under Find models, and the results use the full width.
+
 ## 0.28.0
 
 - New navigation when you open the agent in a browser: on wide screens a sidebar shows the sub-pages of the area you are in (printers, spools, library views and folders), tablets get a slim bar, phones keep the bottom bar.
