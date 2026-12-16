@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.32.1
+
+- Snapmaker U1: a spool linked to the chips of two heads no longer jumps between the heads; choosing or removing a spool by hand sticks.
+
 ## 0.32.0
 
 - New request page (AllMyPrinters Pro, Requests): catalog cards with photos, description and fixed price, a detail view with gallery and colours, several models in one request, a page designer with logo, cover, accent colour, delivery, prices, fields and legal links, a catalog editor, embedding on your own website and a report link for visitors.
