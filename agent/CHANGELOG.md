@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.32.0
+
+- New request page (AllMyPrinters Pro, Requests): catalog cards with photos, description and fixed price, a detail view with gallery and colours, several models in one request, a page designer with logo, cover, accent colour, delivery, prices, fields and legal links, a catalog editor, embedding on your own website and a report link for visitors.
+
 ## 0.31.1
 
 - The AllMyPrinters phone app (Android and iPhone) paired with this agent now also shows the plate editor (text, shapes, measure, cut, per-part settings, best orientation), the quick search, "Offer on my request page" and "Hide slots". The app keeps its familiar layout.
