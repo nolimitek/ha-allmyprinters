@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.32.2
+
+- Print requests, Design page: when the agent is opened via http://, a clear hint with an “Open page” button replaces the preview that said “This browser is too old”.
+- Design page: cards no longer slide under the preview on medium-wide windows.
+
 ## 0.32.1
 
 - Snapmaker U1: a spool linked to the chips of two heads no longer jumps between the heads; choosing or removing a spool by hand sticks.
