@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.32.4
+
+- Print requests: info sections on your request page (for example payment options with text, link and a QR code image). Customers expand them.
+- Print requests: offer a model with several plates as one item.
+- Spool labels: 4 × 6 in and custom sheet sizes.
+- Remote access: reconnects faster after the app was in the background.
+
 ## 0.32.3
 
 - Model search: on a model page, go to the next or previous result with the arrows at the top right, by swiping on a phone or with the arrow keys on a PC.
