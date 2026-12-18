@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.32.3
+
+- Model search: on a model page, go to the next or previous result with the arrows at the top right, by swiping on a phone or with the arrow keys on a PC.
+- Print requests, Design page: the embed code makes the request page grow with its content in your website.
+- Model page on a PC: buttons no longer stick out on the right.
+
 ## 0.32.2
 
 - Print requests, Design page: when the agent is opened via http://, a clear hint with an “Open page” button replaces the preview that said “This browser is too old”.
