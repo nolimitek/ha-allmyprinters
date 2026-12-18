@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.33.0
+
+- Printer errors (Bambu Lab): the printer card shows the error in your language with the buttons from the printer (Resume, Abort, OK …) and a help link.
+- First layer: adjust the Z offset while printing (Klipper, Creality K1/K2, Flashforge AD5X) and see the bed mesh as a coloured map (Klipper, Creality).
+- Filament (⋯ menu): load and unload in one dialog with progress – Snapmaker U1, Klipper with load/unload macros, Bambu Lab AMS + external spool, Creality CFS, Elegoo Centauri Carbon 2, Flashforge AD5X.
+- Compact printer card: long names are no longer cut off.
+
 ## 0.32.4
 
 - Print requests: info sections on your request page (for example payment options with text, link and a QR code image). Customers expand them.
