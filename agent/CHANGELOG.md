@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.34.1
+
+- Long color names are no longer cut off after 50 characters. Spools picked from the catalog get their full name back.
+- Storage locations: long names wrap, and spools are shown in their real color.
+
 ## 0.34.0
 
 - Claude and ChatGPT show cards from AllMyPrinters: workshop, print preview, model search, help after a failed print (Pro).
