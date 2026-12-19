@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.34.0
+
+- Claude and ChatGPT show cards from AllMyPrinters: workshop, print preview, model search, help after a failed print (Pro).
+- AI parts: parts designed with AI keep their versions and get sliders for their dimensions (Library, Pro).
+- Anycubic Kobra X: files from OrcaSlicer now tell the printer how much to purge on color changes. The purge amount can be adjusted.
+
 ## 0.33.1
 
 - Spool labels: printing from a browser no longer prints the search field, so labels start at the top of the sheet again. The costs PDF is fixed as well.
