@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.33.1
+
+- Spool labels: printing from a browser no longer prints the search field, so labels start at the top of the sheet again. The costs PDF is fixed as well.
+- My spools: long color names wrap and stay readable in tiles and list instead of running out of the card.
+
 ## 0.33.0
 
 - Printer errors (Bambu Lab): the printer card shows the error in your language with the buttons from the printer (Resume, Abort, OK …) and a help link.
