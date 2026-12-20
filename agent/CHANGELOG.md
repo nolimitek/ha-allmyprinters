@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.35.4
+
+- Before the first printer is added, the setup steps sit on a card like every other section.
+
 ## 0.35.3
 
 - With one printer, Printers now opens its page directly.
