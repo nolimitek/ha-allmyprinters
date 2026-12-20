@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.34.2
+
+- Spool labels: all labels on a sheet use the same text size. Long brands, materials and colors wrap.
+- Spools: add as many colors as you need with “+”. Editing a spool with three or more colors keeps all of them.
+- Docs: which Klipper macros load and unload filament.
+
 ## 0.34.1
 
 - Long color names are no longer cut off after 50 characters. Spools picked from the catalog get their full name back.

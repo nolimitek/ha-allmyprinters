@@ -31,6 +31,21 @@ The integration itself comes from HACS: add `https://github.com/nolimitek/ha-all
 The app uses the host network so it can find printers (Bambu Lab, Elegoo and network search) and phones can pair
 over Wi-Fi. It listens on port **8090**; if another program already uses that port, the app cannot start.
 
+## Load and unload filament (Klipper)
+
+In the printer's ⋯ menu → Filament. Stock Klipper has no commands for this, so the agent uses macros from your
+printer configuration. The entry shows up when at least one macro of these pairs exists (names in capitals, first match wins):
+
+| Load | Unload |
+|---|---|
+| `LOAD_FILAMENT` | `UNLOAD_FILAMENT` |
+| `LOAD_MATERIAL` | `QUIT_MATERIAL` |
+| `FILAMENT_LOAD` | `FILAMENT_UNLOAD` |
+
+The macros are called without parameters (no `TEMP=`). If the nozzle is below 170 °C, the agent first heats it for the material of the
+assigned spool (PLA 210 °C, PETG 240 °C, ABS 250 °C, 220 °C if unknown), runs the macro and switches the heater off again. If the nozzle is
+already hot, it only runs the macro. The Snapmaker U1 uses its own commands and needs no macros.
+
 ## Data and backups
 
 Spools, printers, history and library live in the app's data folder and are part of Home Assistant backups.
