@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.35.5
+
+- Label sheets print without the menu and start at the paper edge again, and the colour dots print in colour without background graphics.
+
 ## 0.35.4
 
 - Before the first printer is added, the setup steps sit on a card like every other section.
