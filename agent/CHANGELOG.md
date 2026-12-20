@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.35.3
+
+- With one printer, Printers now opens its page directly.
+- Bambu Lab X2D, H2D and H2C: our slicer uses the nozzle that the AMS slot is connected to, and the print file describes both nozzles. Printers rejected the earlier file with 0500-4046.
+- Without a live picture you see your printer, not the model. The camera selection and the printer display are right below the picture.
+- All pages use the same cards.
+- Slicing on our server: the agent shows how many slices are left today.
+
 ## 0.35.2
 
 - Computer: one menu instead of two side by side. The pages of an area expand below its name, and every page gets more room.
