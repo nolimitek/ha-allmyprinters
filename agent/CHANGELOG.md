@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.35.2
+
+- Computer: one menu instead of two side by side. The pages of an area expand below its name, and every page gets more room.
+- Print: the shortcuts to finished G-code and to the plate editor are now buttons next to the title.
+- The tabs on the printer page match the rest of the design.
+
 ## 0.35.1
 
 - Phone: the More menu is now a short overview with tiles, and every settings group opens its own list.
