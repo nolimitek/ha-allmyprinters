@@ -49,7 +49,7 @@ already hot, it only runs the macro. The Snapmaker U1 uses its own commands and 
 ## Data and backups
 
 Spools, printers, history and library live in the app's data folder and are part of Home Assistant backups.
-Moving from the Docker agent: in the old agent use **Settings → Backup → Save as file**, then **Load backup** here.
+Moving from the Docker agent: in the old agent use **Settings → Back up data → Save as file**, then **Load backup** here.
 
 ## Help
 

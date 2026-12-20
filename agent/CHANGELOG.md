@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.35.0
+
+- New interface: areas on the left (Print, Printers, Models, Filament, Workshop, Settings), each with its own pages. Every printer has its own page, and every setting has its own page. You can switch back to the previous view in Settings → Appearance.
+- Library: choose between the photo from the platform and the 3D model. Your own photo always comes first.
+- Spool management can be switched off. Nothing is deducted then, and printers only show the color and material of their slots.
+
 ## 0.34.2
 
 - Spool labels: all labels on a sheet use the same text size. Long brands, materials and colors wrap.
