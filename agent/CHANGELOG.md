@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.35.1
+
+- Phone: the More menu is now a short overview with tiles, and every settings group opens its own list.
+- Settings: an overview with tiles for every page.
+- Print: the model is shown in 3D, also when your library shows photos.
+- All pages use the full width of large screens, and Locations shows all spools.
+- Labels: the preview no longer ends halfway through the list.
+
 ## 0.35.0
 
 - New interface: areas on the left (Print, Printers, Models, Filament, Workshop, Settings), each with its own pages. Every printer has its own page, and every setting has its own page. You can switch back to the previous view in Settings → Appearance.
