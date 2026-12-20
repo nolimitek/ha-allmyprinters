@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.35.6
+
+- Home Assistant plugs: add the plug's power and energy sensors (Find sensors fills them in) and the agent measures the real electricity cost of each print, like with Shelly and Tasmota.
+
 ## 0.35.5
 
 - Label sheets print without the menu and start at the paper edge again, and the colour dots print in colour without background graphics.
