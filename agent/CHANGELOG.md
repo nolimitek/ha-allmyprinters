@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.35.7
+
+- Timelapse Studio: new choice Picture. Whole picture (now the default) keeps the entire camera image in 9:16 and 1:1 and fills the free space with a blurred copy, so the print is never cut off. Crop fills the frame as before.
+- Slots: with hidden slots, the pictures of AMS/ACE/CFS units showed the spools of the next unit. Each unit now shows its own spools.
+
 ## 0.35.6
 
 - Home Assistant plugs: add the plug's power and energy sensors (Find sensors fills them in) and the agent measures the real electricity cost of each print, like with Shelly and Tasmota.
