@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.36.4
+
+- Snapmaker U1 with multiACE+ and its web interface: starting a print sends the file through multiACE's own preflight. multiACE matches every colour to a loaded spool, plans the swaps, loads the heads and starts the print itself. If a material is missing or the plan does not fit, nothing starts and AllMyPrinters tells you why. Without the multiACE web interface the print starts as before.
+
 ## 0.36.3
 
 - Snapmaker U1 with multiACE+: every connected unit (ACE Pro, ACE 2 Pro, CFS Nano) shows up under Slots with its four slots (material, brand, colour, which head a slot feeds), temperature and humidity.
