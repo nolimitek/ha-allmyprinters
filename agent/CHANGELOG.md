@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.35.8
+
+- New optional look "Clear" under Settings → Appearance → Interface: light with orange accents, the Inter typeface and, on a computer, the menu at the top with the pages of each area in a column on the left. The current look stays the default; you can switch back at any time.
+
 ## 0.35.7
 
 - Timelapse Studio: new choice Picture. Whole picture (now the default) keeps the entire camera image in 9:16 and 1:1 and fills the free space with a blurred copy, so the print is never cut off. Crop fills the frame as before.
