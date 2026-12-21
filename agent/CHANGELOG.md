@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.36.0
+
+- Spool labels: named templates. Save as template asks for a name; your templates are stored in the agent (the PC and the paired app see the same ones), appear at the top of the template list under My templates and restore sheet, label size, margins, gaps, layout and content. Saving with the same name replaces a template; templates can be deleted.
+- Library, model search, contests and AI parts: at most six cards per row on wide screens.
+
 ## 0.35.9
 
 - Printer page: the tabs (State, Control, Slots, Files, Maintenance, Setup) switch instantly; fresh printer data follows in the background.
