@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.35.9
+
+- Printer page: the tabs (State, Control, Slots, Files, Maintenance, Setup) switch instantly; fresh printer data follows in the background.
+- Library: the folder of a model is now picked from a list of all folders; New folder … opens a text field.
+- Model search: at most six cards per row.
+- Spool labels: new option Colour code (hex) next to the colour name, new layout Compact (text on top, QR code bottom right) and the template Filament swatch 40 × 30 mm.
+
 ## 0.35.8
 
 - New optional look "Clear" under Settings → Appearance → Interface: light with orange accents, the Inter typeface and, on a computer, the menu at the top with the pages of each area in a column on the left. The current look stays the default; you can switch back at any time.
