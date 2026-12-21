@@ -28,5 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.14"
-      - run: pip install pytest-homeassistant-custom-component PyTurboJPEG   # PyTurboJPEG: HA camera component (camera.py)
+      # habluetooth < 10: 10.0 (20.12.2026) dropped habluetooth.util.recover_adapter, which the test plugin (mock_bluetooth_adapters) patches
+      # for every test → all tests error out. Remove the pin once pytest-homeassistant-custom-component no longer patches it.
+      - run: pip install pytest-homeassistant-custom-component PyTurboJPEG "habluetooth<10"   # PyTurboJPEG: HA camera component (camera.py)
       - run: pytest -q
