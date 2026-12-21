@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.36.3
+
+- Snapmaker U1 with multiACE+: every connected unit (ACE Pro, ACE 2 Pro, CFS Nano) shows up under Slots with its four slots (material, brand, colour, which head a slot feeds), temperature and humidity.
+- Drying for multiACE units: start (temperature, duration) and stop right from AllMyPrinters.
+
 ## 0.36.2
 
 - Expert settings: new field Max. print speed (mm/s) under Nozzle, temperature and speed. Enter the speed from the spool, e.g. 40 for most TPU; every printing move stays at or below it (needs AllMyPrinters Slicer 1.0.27 or newer). Like the temperatures it applies to this print only.
