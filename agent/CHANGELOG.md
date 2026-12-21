@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.36.2
+
+- Expert settings: new field Max. print speed (mm/s) under Nozzle, temperature and speed. Enter the speed from the spool, e.g. 40 for most TPU; every printing move stays at or below it (needs AllMyPrinters Slicer 1.0.27 or newer). Like the temperatures it applies to this print only.
+
 ## 0.36.1
 
 - Spool labels: a logo per brand. Upload it once under Logos per brand on the labels page (PNG or SVG, optionally turned black and white and trimmed); with Logo on under Content it replaces the brand name above the material. Brands without a logo keep their name.
