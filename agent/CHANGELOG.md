@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.36.5
+
+- Labels: choose the address in the QR code. Empty = allmyprinters.com (the app scanner); with your agent's address a phone camera opens the spool right in the agent.
+- Labels with logos: every logo grows to the same height (limited by the width), brands without a logo are printed just as large.
+- Signing in after scanning a label opens that spool, and a signed-in browser stays signed in when a label is scanned with the camera.
+- Security: links from other websites can only open the agent's pages. Before, such a link could trigger actions on an agent without a password.
+
 ## 0.36.4
 
 - Snapmaker U1 with multiACE+ and its web interface: starting a print sends the file through multiACE's own preflight. multiACE matches every colour to a loaded spool, plans the swaps, loads the heads and starts the print itself. If a material is missing or the plan does not fit, nothing starts and AllMyPrinters tells you why. Without the multiACE web interface the print starts as before.
