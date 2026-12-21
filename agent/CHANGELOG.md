@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.36.1
+
+- Spool labels: a logo per brand. Upload it once under Logos per brand on the labels page (PNG or SVG, optionally turned black and white and trimmed); with Logo on under Content it replaces the brand name above the material. Brands without a logo keep their name.
+- Smart plug via Home Assistant: Find sensors now works with a non-admin user. Home Assistant only allows the automatic search for admins, so the agent tries the usual sensor names and says so instead of reporting a wrong token.
+
 ## 0.36.0
 
 - Spool labels: named templates. Save as template asks for a name; your templates are stored in the agent (the PC and the paired app see the same ones), appear at the top of the template list under My templates and restore sheet, label size, margins, gaps, layout and content. Saving with the same name replaces a template; templates can be deleted.
