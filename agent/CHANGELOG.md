@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.37.1
+
+- Bambu Lab: if Developer Mode is off, you are told before anything is uploaded, with the steps for your printer model (P1 and A1 series are now detected too).
+- Bambu Lab: if a print does not start, you see the printer's own reason. Uploads to the internal storage (P2S, H2, X2D) are retried, and a filament change in progress is waited for.
+
 ## 0.37.0
 
 - Windows program only: failure detection (spaghetti) is now built in as a beta. Nothing changes for Home Assistant, here detection still uses Obico's own container.
