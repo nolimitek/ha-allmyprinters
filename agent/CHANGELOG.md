@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.37.0
+
+- Windows program only: failure detection (spaghetti) is now built in as a beta. Nothing changes for Home Assistant, here detection still uses Obico's own container.
+
 ## 0.36.5
 
 - Labels: choose the address in the QR code. Empty = allmyprinters.com (the app scanner); with your agent's address a phone camera opens the spool right in the agent.
