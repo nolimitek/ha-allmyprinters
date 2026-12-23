@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.37.2
+
+- Smart plug with a Klipper printer whose Raspberry Pi stays on: after "Switch on", the agent restarts Klipper once if it has lost the connection to the printer board. The card shows "Starting" in the meantime. Other Klipper errors stay visible and are never restarted.
+
 ## 0.37.1
 
 - Bambu Lab: if Developer Mode is off, you are told before anything is uploaded, with the steps for your printer model (P1 and A1 series are now detected too).
