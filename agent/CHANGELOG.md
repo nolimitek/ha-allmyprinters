@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.37.3
+
+- Wrong material: the agent compares the material of the print with the spool or slot right before the start and asks if they don't match. This also covers finished G-code files, files on the printer and scheduled prints.
+- Printers that don't report their filament: the Print page chooses the material of the assigned spool.
+- Anycubic in LAN mode: a spool is taken out of its slot when the slot has been empty for about 30 seconds, never during a print.
+- When a slot reports the material and colour of exactly one free spool, AllMyPrinters asks "Is this #5 …?" and one tap assigns it.
+- Layer height: 0.3 mm added to the list.
+
 ## 0.37.2
 
 - Smart plug with a Klipper printer whose Raspberry Pi stays on: after "Switch on", the agent restarts Klipper once if it has lost the connection to the printer board. The card shows "Starting" in the meantime. Other Klipper errors stay visible and are never restarted.
