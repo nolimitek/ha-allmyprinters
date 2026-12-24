@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.37.4
+
+- Anycubic Kobra X in LAN mode: the Files tab lists the files on the printer with picture, time and filament, and prints them without uploading them again. You choose the slot for every filament.
+- Before a file on the printer starts, the agent also asks if the camera still sees something on the plate.
+- Files on the printer: "Print anyway" is right below the warning.
+- After "Upload only", a button opens the files on the printer. The text no longer mentions the Anycubic cloud.
+- Flashforge: a clear message when LAN mode is off.
+
 ## 0.37.3
 
 - Wrong material: the agent compares the material of the print with the spool or slot right before the start and asks if they don't match. This also covers finished G-code files, files on the printer and scheduled prints.
