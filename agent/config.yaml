@@ -1,5 +1,5 @@
 name: AllMyPrinters Agent
-version: "0.38.8"
+version: "0.39.0"
 slug: allmyprinters_agent
 description: Your 3D printers, spools and filament boxes in one place, running inside Home Assistant.
 url: https://github.com/nolimitek/ha-allmyprinters/tree/main/agent
@@ -18,6 +18,12 @@ panel_title: AllMyPrinters
 discovery:
   - allmyprinters
 hassio_api: true
+# The detection model (200 MB) can be downloaded again, so it stays out of backups
+backup_exclude:
+  - "*.onnx"
+  - "**/*.onnx"
+  - "*.onnx.part"
+  - "**/*.onnx.part"
 options:
   language: en
   remote_access: true

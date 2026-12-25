@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.39.0
+
+- Failure detection (spaghetti) is built in, no second container needed (beta): turn it on under Settings > Monitoring. The agent downloads the detection model by Obico once (about 200 MB, not part of your Home Assistant backups). It needs about 220 MB of memory while printing and briefly about 550 MB when it starts.
+- Fixed: the menu of a slot was cut off by the card.
+
 ## 0.38.8
 
 - New logo.
