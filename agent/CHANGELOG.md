@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.38.8
+
+- New logo.
+
 ## 0.38.7
 
 - New look "Light and Dark": big photos in the color of your filament, on computers and phones. It is now the default. The previous looks are still there: Settings > Appearance > Interface.
