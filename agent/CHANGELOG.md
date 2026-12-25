@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.38.7
+
+- New look "Light and Dark": big photos in the color of your filament, on computers and phones. It is now the default. The previous looks are still there: Settings > Appearance > Interface.
+- Spools are color cards with a reel that gets thinner as the spool runs out.
+- Print page: the steps follow one another, and after slicing you get an overview with preview, time, filament and cost.
+- Spool labels: choose which spools to print and how many of each.
+- Shared prints: the link can open on your own website (Pro).
+- Timelapse studio: the preview shows the new format right away.
+- Fixed: "Cancel" no longer deletes a model that has more files, and "When to print?" no longer says that the spool was not found.
+
 ## 0.37.4
 
 - Anycubic Kobra X in LAN mode: the Files tab lists the files on the printer with picture, time and filament, and prints them without uploading them again. You choose the slot for every filament.
