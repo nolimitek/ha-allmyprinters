@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.40.0
+
+- Groundwork for AllMyPrinters Pro in the Android app: a plan bought in the app will also cover the agents connected to it. Nothing changes for you until the app offers it.
+
 ## 0.39.1
 
 - An STL or a 3MF that is not sliced yet now opens in the slicer instead of going to the printer.
