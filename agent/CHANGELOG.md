@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.39.1
+
+- An STL or a 3MF that is not sliced yet now opens in the slicer instead of going to the printer.
+- Elegoo Neptune 4: waits while the printer prepares a print, with a clear message instead of "SD busy".
+- Klipper: if the web server of the printer is briefly unavailable, only the start command is sent again.
+- Snapmaker U1 screen: scroll with the mouse wheel, by dragging or swiping.
+- Shared prints on your own website: the embed code fills the whole page.
+
 ## 0.39.0
 
 - Failure detection (spaghetti) is built in, no second container needed (beta): turn it on under Settings > Monitoring. The agent downloads the detection model by Obico once (about 200 MB, not part of your Home Assistant backups). It needs about 220 MB of memory while printing and briefly about 550 MB when it starts.
