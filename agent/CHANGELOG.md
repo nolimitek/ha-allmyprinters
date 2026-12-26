@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.40.1
+
+- On the phone, the More menu is short and tidy: settings and help are one line each, and a back arrow at the top takes you up one level at a time.
+
 ## 0.40.0
 
 - Groundwork for AllMyPrinters Pro in the Android app: a plan bought in the app will also cover the agents connected to it. Nothing changes for you until the app offers it.
