@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.40.2
+
+- With "Show printing printers as a slim line" turned on, clicking a printer opens its large card again.
+- If a printer cannot be reached while sending, the message now says so and offers the connection check.
+- Snapmaker U1 display: dragging no longer jumps to the corner.
+
 ## 0.40.1
 
 - On the phone, the More menu is short and tidy: settings and help are one line each, and a back arrow at the top takes you up one level at a time.
