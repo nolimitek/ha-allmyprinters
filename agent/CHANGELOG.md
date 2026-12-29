@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.40.5
+
+- After the plate editor, the print page shows your edited plate and the slots you chose instead of the picture of the original file.
+
 ## 0.40.4
 
 - Plate editor: give one copy or one part of a 3MF file its own color (files from Bambu Studio and OrcaSlicer).
