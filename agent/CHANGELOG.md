@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.40.3
+
+- Enter a changed access code, password or API key again right at the printer, for every kind of printer. The new one is checked before it is saved.
+- When sending fails, the message says why and what to do.
+- Restart Klipper from the message when it reports a shutdown or an error.
+- Shared prints: short link, visible for 5 minutes after the print ends.
+- Pushover: priority for problems and for everything else.
+
 ## 0.40.2
 
 - With "Show printing printers as a slim line" turned on, clicking a printer opens its large card again.
