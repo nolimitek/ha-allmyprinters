@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.40.4
+
+- Plate editor: give one copy or one part of a 3MF file its own color (files from Bambu Studio and OrcaSlicer).
+- If everything on the plate uses the same slot, that slot is already selected when you print.
+
 ## 0.40.3
 
 - Enter a changed access code, password or API key again right at the printer, for every kind of printer. The new one is checked before it is saved.
