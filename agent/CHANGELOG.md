@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.40.6
+
+- Models with several plates: the overview and the print history show the plate being printed, not always plate 1.
+- Finished files from Bambu Studio (.gcode.3mf) printed through AllMyPrinters: the filament is now deducted per slot.
+
 ## 0.40.5
 
 - After the plate editor, the print page shows your edited plate and the slots you chose instead of the picture of the original file.
