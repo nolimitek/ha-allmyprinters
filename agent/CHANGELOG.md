@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.40.7
+
+- Centauri Carbon 2: filament is now deducted for prints started from the Elegoo slicer or at the printer. A cancelled print only counts what was printed.
+- New setting: turn off questions about spools at the printers. Your spool list stays (Settings → Spool management).
+
 ## 0.40.6
 
 - Models with several plates: the overview and the print history show the plate being printed, not always plate 1.
