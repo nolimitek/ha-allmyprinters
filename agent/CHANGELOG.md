@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.40.8
+
+- Nozzle and bed temperature can be entered for each spool. They stay when you only change the color of a catalog filament.
+- Cancelled prints that were not started from AllMyPrinters now deduct the right amount (Klipper and Creality printers).
+- Centauri Carbon 2: the app now says when too many apps are connected to the printer, instead of just "not reachable".
+
 ## 0.40.7
 
 - Centauri Carbon 2: filament is now deducted for prints started from the Elegoo slicer or at the printer. A cancelled print only counts what was printed.
