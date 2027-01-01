@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.40.9
+
+- iPhone: in long windows, such as editing a spool, the buttons at the bottom (Save, Cancel) were hidden below the edge. They are visible again.
+- iPhone: date fields no longer stick out of the window.
+
 ## 0.40.8
 
 - Nozzle and bed temperature can be entered for each spool. They stay when you only change the color of a catalog filament.
