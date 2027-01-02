@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.40.11
+
+- The model picture on the printer card now fills up while printing. Before, it only changed after reloading the page.
+
 ## 0.40.10
 
 - Klipper printers such as the Snapmaker U1: finished .gcode.3mf files could be uploaded but not started. The G-code inside is now sent, and a missing .gcode ending is added.
