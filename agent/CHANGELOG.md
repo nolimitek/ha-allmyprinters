@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.41.0
+
+- New calculator under Costs (Pro): work out what a print costs you and what to charge, from a finished print, a model or by hand. Save it as a project or as a PDF.
+- Timelapse studio: videos run smoothly and no longer stutter.
+
 ## 0.40.11
 
 - The model picture on the printer card now fills up while printing. Before, it only changed after reloading the page.
