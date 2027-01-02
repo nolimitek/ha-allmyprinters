@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.40.10
+
+- Klipper printers such as the Snapmaker U1: finished .gcode.3mf files could be uploaded but not started. The G-code inside is now sent, and a missing .gcode ending is added.
+- If such a file was sliced for a Bambu printer, the app stops before sending and says so.
+
 ## 0.40.9
 
 - iPhone: in long windows, such as editing a spool, the buttons at the bottom (Save, Cancel) were hidden below the edge. They are visible again.
